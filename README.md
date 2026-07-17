@@ -5,7 +5,11 @@ A Claude Code skill that turns a product and an actor reference photo into a fin
 unbroken take, shipped as a single seamless 9:16 MP4. Built on the
 [MaxFusion](https://maxfusion.ai) MCP.
 
-See `examples/` for real outputs of this pipeline.
+Real outputs of this pipeline (click a preview for the full MP4 with sound):
+
+| | | |
+|:---:|:---:|:---:|
+| [![gym](examples/final_916_gym.gif)](examples/final_916_gym.mp4) | [![room](examples/final_916_room.gif)](examples/final_916_room.mp4) | [![room alt](examples/final_916_room_alt.gif)](examples/final_916_room_alt.mp4) |
 
 ## Why it exists
 
